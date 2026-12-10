@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="kursovaya/kursovaya.vcxproj" Id="a68fd214-2df1-4253-b071-32509b9809f7" />
+  <Project Path="SkinServer/SkinServer.vcxproj" Id="865b98b6-4d45-45fb-9812-faa54d00d7a4" />
+</Solution>
